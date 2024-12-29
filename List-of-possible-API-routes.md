@@ -172,7 +172,8 @@ Pulled from home.personalcaptial.com/static/js/app.commons.bundle.*.js
         "updates2": "/api/transaction/updateUserTransactions2",
         "updateTransactionSplits": "/api/transaction/updateTransactionSplits",
         "cancel": "/api/transaction/cancelTransaction",
-        "removeTransactionImage": "/api/transaction/removeTransactionImage"
+        "removeTransactionImage": "/api/transaction/removeTransactionImage",
+        "createUserTransaction": "/api/transaction/createUserTransaction"
     },
     "Tags": {
         "get": {
